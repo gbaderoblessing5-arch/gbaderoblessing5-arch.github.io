@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.gbaderoblessing5_arch.twa",
+      "sha256_cert_fingerprints": [
+        "5C:24:7A:5E:1F:2B:77:13:5E:9D:DC:35:D3:E9:46:45:95:70:9D:EE:84:29:21:25:1F:50:56:F9:78:EA:97:84"
+      ]
+    }
+  }
+]
